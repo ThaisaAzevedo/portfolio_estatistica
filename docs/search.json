@@ -1,93 +1,114 @@
 [
   {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contato",
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projetos",
     "section": "",
-    "text": "Universidade Estadual da Paraíba\nDepartamento de Estatística - CCT\nCampina Grande, Paraíba\n\n\n\n\nE-mail:\nthaisa.azevedo@aluno.uepb.edu.br"
+    "text": "Dashboard interativo | Python e Streamlit\nProjeto desenvolvido em equipe na disciplina de Consultoria Estatística para analisar dados do e-commerce Olist.\nA aplicação reúne indicadores de vendas, análises logísticas, avaliações de clientes, classificação de sentimentos, mapas, séries temporais e recomendações consultivas. Também possui um assistente de Inteligência Artificial para interação com os dados.\nPrincipais tecnologias: Python, Streamlit, Pandas, Plotly, Statsmodels e Groq API.\nAcessar aplicação"
+  },
+  {
+    "objectID": "projects.html#olist-business-intelligence",
+    "href": "projects.html#olist-business-intelligence",
+    "title": "Projetos",
+    "section": "",
+    "text": "Dashboard interativo | Python e Streamlit\nProjeto desenvolvido em equipe na disciplina de Consultoria Estatística para analisar dados do e-commerce Olist.\nA aplicação reúne indicadores de vendas, análises logísticas, avaliações de clientes, classificação de sentimentos, mapas, séries temporais e recomendações consultivas. Também possui um assistente de Inteligência Artificial para interação com os dados.\nPrincipais tecnologias: Python, Streamlit, Pandas, Plotly, Statsmodels e Groq API.\nAcessar aplicação"
+  },
+  {
+    "objectID": "projects.html#modelagem-e-previsão-da-taxa-de-suicídios",
+    "href": "projects.html#modelagem-e-previsão-da-taxa-de-suicídios",
+    "title": "Projetos",
+    "section": "Modelagem e Previsão da Taxa de Suicídios",
+    "text": "Modelagem e Previsão da Taxa de Suicídios\nAnálise de séries temporais | R\nProjeto de modelagem e previsão da taxa de suicídios no período de 1980 a 2023, utilizando dados anuais do IPEADATA.\nForam comparados os modelos de Suavização Exponencial Simples, Holt e ETS. A avaliação pelas métricas MAE e RMSE indicou que o modelo ETS(A,A,N) apresentou o melhor desempenho preditivo.\nPrincipais tecnologias: R, pacote forecast, séries temporais, visualização de dados e Quarto.\nVer relatório"
   },
   {
     "objectID": "cv.html",
     "href": "cv.html",
-    "title": "Curriculum Vitae",
+    "title": "Currículo",
     "section": "",
-    "text": "Nome: Thaisa Erica da Costa Azevedo\nLattes: http://lattes.cnpq.br/\nORCID: https://orcid.org/\nLinkedin: https://www.linkedin.com/in/thaisa-azevedo-96a64b23b/\nEmail: thaisaerica@hotmail.com"
+    "text": "Estudante de Estatística | Dados e Business Intelligence\n✉️ E-mail GitHub LinkedIn"
   },
   {
-    "objectID": "cv.html#identificação",
-    "href": "cv.html#identificação",
-    "title": "Curriculum Vitae",
+    "objectID": "cv.html#thaisa-azevedo",
+    "href": "cv.html#thaisa-azevedo",
+    "title": "Currículo",
     "section": "",
-    "text": "Nome: Thaisa Erica da Costa Azevedo\nLattes: http://lattes.cnpq.br/\nORCID: https://orcid.org/\nLinkedin: https://www.linkedin.com/in/thaisa-azevedo-96a64b23b/\nEmail: thaisaerica@hotmail.com"
+    "text": "Estudante de Estatística | Dados e Business Intelligence\n✉️ E-mail GitHub LinkedIn"
   },
   {
     "objectID": "cv.html#formação-acadêmica",
     "href": "cv.html#formação-acadêmica",
-    "title": "Curriculum Vitae",
-    "section": "Formação Acadêmica",
-    "text": "Formação Acadêmica\n\nGraduação\n2020.1 ~ … : Bacharelado em Estatística\nUniversidade Federal da Paraíba (UFPB)"
+    "title": "Currículo",
+    "section": "Formação acadêmica",
+    "text": "Formação acadêmica\n\nBacharelado em Estatística\nUniversidade Estadual da Paraíba (UEPB)\nCentro de Ciências e Tecnologia — CCT\nPeríodo: 2020.1 – atual"
   },
   {
-    "objectID": "cv.html#métricas-de-produção",
-    "href": "cv.html#métricas-de-produção",
-    "title": "Curriculum Vitae",
-    "section": "Métricas de Produção",
-    "text": "Métricas de Produção\n\n\nWarning: pacote 'DT' foi compilado no R versão 4.4.3"
+    "objectID": "cv.html#competências",
+    "href": "cv.html#competências",
+    "title": "Currículo",
+    "section": "Competências",
+    "text": "Competências\n\n\n\nÁreas de interesse\n\nAnálise exploratória de dados\nVisualização de dados\nInferência estatística\nModelagem estatística\nConsultoria estatística\nCiência de Dados\n\n\n\n\nConhecimentos técnicos\n\nLinguagens: R, Python e SQL\nFerramentas: Git, GitHub, Quarto e RStudio\nBibliotecas: Pandas, NumPy, Plotly e Statsmodels\nAplicações web: Streamlit\nBusiness Intelligence: visualização e análise de indicadores"
+  },
+  {
+    "objectID": "cv.html#projetos",
+    "href": "cv.html#projetos",
+    "title": "Currículo",
+    "section": "Projetos",
+    "text": "Projetos\n\nOlist Business Intelligence\nDashboard interativo desenvolvido em equipe na disciplina de Consultoria Estatística para análise dos dados do e-commerce Olist. O projeto integra análises de vendas, logística, satisfação dos clientes e sentimentos dos comentários.\nA aplicação apresenta indicadores, gráficos, mapas, modelos estatísticos, séries temporais, recomendações consultivas e um assistente de Inteligência Artificial para interação com os dados.\nTecnologias: Python, Streamlit, Pandas, NumPy, Plotly, Statsmodels, SciPy e Groq API.\nAcessar aplicação\n\n\nModelagem e Previsão da Taxa de Suicídios (1980–2023)\nAnálise de série temporal desenvolvida com dados anuais do IPEADATA. O projeto compara os métodos de Suavização Exponencial Simples, Holt e ETS para modelar a evolução da taxa e realizar previsões.\nOs modelos foram avaliados pelas métricas MAE e RMSE. O modelo ETS(A,A,N) apresentou o melhor desempenho preditivo, identificando uma tendência crescente e ausência de sazonalidade.\nTecnologias: R, pacote forecast, análise de séries temporais, visualização de dados e Quarto."
+  },
+  {
+    "objectID": "cv.html#experiência-profissional",
+    "href": "cv.html#experiência-profissional",
+    "title": "Currículo",
+    "section": "Experiência profissional",
+    "text": "Experiência profissional\n\nAtendente de Telemarketing — AeC\nPeríodo: maio de 2025 – atual\n\nAtendimento e suporte aos clientes por telefone e chat;\nEsclarecimento de dúvidas sobre produtos e serviços;\nRegistro e atualização das informações de atendimento;\nIdentificação e encaminhamento de solicitações;\nResolução de problemas conforme os procedimentos da empresa;\nCumprimento de metas de qualidade e produtividade.\n\n\n\nAnalista de Crédito — Grupo M3 Soluções\nPeríodo: agosto de 2019 – janeiro de 2025\n\nAtendimento e orientação sobre produtos financeiros;\nSimulação e contratação de empréstimos e consórcios;\nAnálise de informações e documentos para operações de crédito;\nApresentação de condições, prazos e formas de pagamento;\nRegistro e acompanhamento de propostas;\nCumprimento dos procedimentos de segurança e qualidade."
   },
   {
     "objectID": "about.html",
     "href": "about.html",
-    "title": "About",
+    "title": "Olá, sou Thaisa Azevedo! 👋",
     "section": "",
-    "text": "About this site"
+    "text": "Sou da área de Estatística e Dados e tenho interesse em transformar dados em informações úteis para apoiar decisões e solucionar problemas reais.\nNeste portfólio, compartilho minha trajetória acadêmica, projetos, análises estatísticas e materiais desenvolvidos durante minha formação."
   },
   {
-    "objectID": "dis_consultoria.html",
-    "href": "dis_consultoria.html",
-    "title": "Disciplinas",
-    "section": "",
-    "text": "📊 Informações✏️ Materiais/ListasExercícios"
+    "objectID": "about.html#áreas-de-interesse",
+    "href": "about.html#áreas-de-interesse",
+    "title": "Olá, sou Thaisa Azevedo! 👋",
+    "section": "Áreas de interesse",
+    "text": "Áreas de interesse\n\nAnálise exploratória de dados\nVisualização e comunicação de resultados\nProbabilidade e inferência estatística\nModelagem estatística\nConsultoria estatística\nProgramação aplicada à análise de dados"
   },
   {
-    "objectID": "dis_consultoria.html#consultoria-estatística-2026.1---noite",
-    "href": "dis_consultoria.html#consultoria-estatística-2026.1---noite",
-    "title": "Disciplinas",
-    "section": "",
-    "text": "📊 Informações✏️ Materiais/ListasExercícios"
+    "objectID": "about.html#ferramentas-e-tecnologias",
+    "href": "about.html#ferramentas-e-tecnologias",
+    "title": "Olá, sou Thaisa Azevedo! 👋",
+    "section": "Ferramentas e tecnologias",
+    "text": "Ferramentas e tecnologias\n\nR e RStudio\nPython\nSQL\nQuarto\nGit e GitHub"
+  },
+  {
+    "objectID": "about.html#objetivo",
+    "href": "about.html#objetivo",
+    "title": "Olá, sou Thaisa Azevedo! 👋",
+    "section": "Objetivo",
+    "text": "Objetivo\nMeu objetivo é aplicar conhecimentos estatísticos e computacionais na resolução de problemas, produzindo análises claras, confiáveis e relevantes.\nEstou sempre buscando aprender novas ferramentas, aperfeiçoar minhas habilidades e participar de projetos que gerem impacto por meio dos dados."
   },
   {
     "objectID": "pagina_inicial.html",
     "href": "pagina_inicial.html",
     "title": "Thaisa Azevedo",
     "section": "",
-    "text": "Aluna de Estatística no Departamento de Estatística da Universidade Estadual da Paraíba (UEPB). Possuo experiência em análise de dados, modelagem estatística e programação em R. Tenho interesse em áreas como Estatística Aplicada, Séries Temporais, Machine Learning, Ciência de Dados.\n\n\n\nEstatística Aplicada Séries Temporais Machine Learning Ciência de Dados"
+    "text": "Sou estudante do curso de Bacharelado em Estatística da Universidade Estadual da Paraíba (UEPB).\nTenho interesse em análise de dados, modelagem estatística e desenvolvimento de soluções orientadas por dados. Durante minha formação, venho desenvolvendo projetos utilizando R, Python, SQL e ferramentas de visualização.\nNeste portfólio, compartilho projetos acadêmicos, análises estatísticas e aplicações desenvolvidas ao longo da minha trajetória."
   },
   {
     "objectID": "pagina_inicial.html#sobre-mim",
     "href": "pagina_inicial.html#sobre-mim",
     "title": "Thaisa Azevedo",
     "section": "",
-    "text": "Aluna de Estatística no Departamento de Estatística da Universidade Estadual da Paraíba (UEPB). Possuo experiência em análise de dados, modelagem estatística e programação em R. Tenho interesse em áreas como Estatística Aplicada, Séries Temporais, Machine Learning, Ciência de Dados.\n\n\n\nEstatística Aplicada Séries Temporais Machine Learning Ciência de Dados"
+    "text": "Sou estudante do curso de Bacharelado em Estatística da Universidade Estadual da Paraíba (UEPB).\nTenho interesse em análise de dados, modelagem estatística e desenvolvimento de soluções orientadas por dados. Durante minha formação, venho desenvolvendo projetos utilizando R, Python, SQL e ferramentas de visualização.\nNeste portfólio, compartilho projetos acadêmicos, análises estatísticas e aplicações desenvolvidas ao longo da minha trajetória."
   },
   {
-    "objectID": "contact.html#informações-de-contato",
-    "href": "contact.html#informações-de-contato",
-    "title": "Contato",
-    "section": "",
-    "text": "Universidade Estadual da Paraíba\nDepartamento de Estatística - CCT\nCampina Grande, Paraíba\n\n\n\n\nE-mail:\nthaisa.azevedo@aluno.uepb.edu.br"
-  },
-  {
-    "objectID": "contact.html#redes-sociais-e-acadêmicas",
-    "href": "contact.html#redes-sociais-e-acadêmicas",
-    "title": "Contato",
-    "section": "Redes Sociais e Acadêmicas",
-    "text": "Redes Sociais e Acadêmicas\nGitHub"
-  },
-  {
-    "objectID": "contact.html#localização",
-    "href": "contact.html#localização",
-    "title": "Contato",
-    "section": "Localização",
-    "text": "Localização\nUniversidade Estadual da Paraíba — Campus I\nCampina Grande, Paraíba"
+    "objectID": "pagina_inicial.html#áreas-de-interesse",
+    "href": "pagina_inicial.html#áreas-de-interesse",
+    "title": "Thaisa Azevedo",
+    "section": "Áreas de interesse",
+    "text": "Áreas de interesse\nEstatística Aplicada Análise de Dados Séries Temporais Machine Learning Business Intelligence Ciência de Dados"
   }
 ]

@@ -1,5 +1,32 @@
 ---
-title: "About"
+title: Olá, sou Thaisa Azevedo! 👋
 ---
 
-About this site
+
+Sou da área de **Estatística e Dados** e tenho interesse em transformar dados em informações úteis para apoiar decisões e solucionar problemas reais.
+
+Neste portfólio, compartilho minha trajetória acadêmica, projetos, análises estatísticas e materiais desenvolvidos durante minha formação.
+
+## Áreas de interesse
+
+- Análise exploratória de dados
+- Visualização e comunicação de resultados
+- Probabilidade e inferência estatística
+- Modelagem estatística
+- Consultoria estatística
+- Programação aplicada à análise de dados
+
+## Ferramentas e tecnologias
+
+- R e RStudio
+- Python
+- SQL
+- Quarto
+- Git e GitHub
+
+
+## Objetivo
+
+Meu objetivo é aplicar conhecimentos estatísticos e computacionais na resolução de problemas, produzindo análises claras, confiáveis e relevantes.
+
+Estou sempre buscando aprender novas ferramentas, aperfeiçoar minhas habilidades e participar de projetos que gerem impacto por meio dos dados.

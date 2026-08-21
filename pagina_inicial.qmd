@@ -1,36 +1,44 @@
 ---
 title: "Thaisa Azevedo"
-subtitle: "Aluna De Estatística | Departamento de Estatística | UEPB"
+subtitle: "Estudante de Estatística | UEPB"
 image: figuras/Image.jpeg
+
 about:
   template: jolla
+  image-shape: round
+  image-width: 18em
   links:
     - icon: linkedin
-      text: Linkedin
+      text: LinkedIn
       href: https://www.linkedin.com/in/thaisa-azevedo-96a64b23b/
+
     - icon: github
-      text: Github
-      href: https://github.com/seu-usuario
+      text: GitHub
+      href: https://github.com/ThaisaAzevedo
+
     - icon: envelope
-      text: Email
-      href: thaisa.azevedo@aluno.uepb.edu.br
+      text: E-mail
+      href: mailto:thaisa.azevedo@aluno.uepb.edu.br
+
 format:
   html:
     css: styles.css
+    toc: false
 ---
-
-
 
 ## Sobre mim
 
-Aluna de Estatística no Departamento de Estatística da Universidade Estadual da Paraíba (UEPB). Possuo experiência em análise de dados, modelagem estatística e programação em R. Tenho interesse em áreas como Estatística Aplicada, Séries Temporais, Machine Learning, Ciência de Dados.
+Sou estudante do curso de **Bacharelado em Estatística** da Universidade Estadual da Paraíba (UEPB).
 
-### Áreas de Interesse
+Tenho interesse em análise de dados, modelagem estatística e desenvolvimento de soluções orientadas por dados. Durante minha formação, venho desenvolvendo projetos utilizando R, Python, SQL e ferramentas de visualização.
 
+Neste portfólio, compartilho projetos acadêmicos, análises estatísticas e aplicações desenvolvidas ao longo da minha trajetória.
 
-::: {.areas}
-<span>Estatística Aplicada</span>
-<span>Séries Temporais</span>
-<span>Machine Learning</span>
-<span>Ciência de Dados</span>
-:::
+## Áreas de interesse
+
+[Estatística Aplicada]{.badge .rounded-pill .bg-primary}
+[Análise de Dados]{.badge .rounded-pill .bg-primary}
+[Séries Temporais]{.badge .rounded-pill .bg-primary}
+[Machine Learning]{.badge .rounded-pill .bg-primary}
+[Business Intelligence]{.badge .rounded-pill .bg-primary}
+[Ciência de Dados]{.badge .rounded-pill .bg-primary}

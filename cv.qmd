@@ -1,47 +1,107 @@
 ---
-title: "Curriculum Vitae"
-format: 
-  html: default
-  pdf: default
+title: "Currículo"
+toc: false
+format:
+  html:
+    code-tools: false
 ---
 
-## Identificação
+## Thaisa Azevedo
 
-**Nome:** Thaisa Erica da Costa Azevedo  
+**Estudante de Estatística | Dados e Business Intelligence**
 
-**Lattes:** [http://lattes.cnpq.br/](***)
-
-**ORCID:** [https://orcid.org/](https://orcid.org/0009-0008-7018-6492)  
-
-**Linkedin:** [https://www.linkedin.com/in/thaisa-azevedo-96a64b23b/](https://www.linkedin.com/in/thaisa-azevedo-96a64b23b/) 
-
-**Email:** thaisaerica@hotmail.com
-
-## Formação Acadêmica
-
-
-### Graduação
-
-**2020.1 ~ ... : Bacharelado em Estatística**  
-Universidade Federal da Paraíba (UFPB)
-
-
-## Métricas de Produção
-
-```{r}
-#| echo: false
-
-library(DT)
-
-# Resumo da produção científica
-metricas <- data.frame(
-  Categoria = c("Artigos em Periódicos", "Capítulos de Livro", "Trabalhos em Conferências", 
-                "Orientações Mestrado", "Orientações Doutorado", "Projetos Coordenados"),
-  Total = c(0, 0, 0, 0, 0, 0),
-  `Últimos 5 anos` = c(0, 0, 0, 0, 0, 0)
-)
-
-DT::datatable(metricas, options = list(dom = 't'), rownames = FALSE)
-```
+[✉️ E-mail](mailto:thaisa.azevedo@aluno.uepb.edu.br){.btn .btn-primary}
+[GitHub](https://github.com/ThaisaAzevedo){.btn .btn-outline-primary target="_blank"}
+[LinkedIn](https://www.linkedin.com/in/thaisa-azevedo-96a64b23b/){.btn .btn-outline-primary target="_blank"}
 
 ---
+
+## Formação acadêmica
+
+### Bacharelado em Estatística
+
+**Universidade Estadual da Paraíba (UEPB)**  
+Centro de Ciências e Tecnologia — CCT  
+**Período:** 2020.1 – atual
+
+---
+
+## Competências
+
+:::: {.columns}
+
+::: {.column width="50%"}
+
+### Áreas de interesse
+
+- Análise exploratória de dados
+- Visualização de dados
+- Inferência estatística
+- Modelagem estatística
+- Consultoria estatística
+- Ciência de Dados
+
+:::
+
+::: {.column width="50%"}
+
+### Conhecimentos técnicos
+
+- **Linguagens:** R, Python e SQL
+- **Ferramentas:** Git, GitHub, Quarto e RStudio
+- **Bibliotecas:** Pandas, NumPy, Plotly e Statsmodels
+- **Aplicações web:** Streamlit
+- **Business Intelligence:** visualização e análise de indicadores
+
+:::
+
+::::
+
+---
+
+## Projetos
+
+### Olist Business Intelligence
+
+Dashboard interativo desenvolvido em equipe na disciplina de **Consultoria Estatística** para análise dos dados do e-commerce Olist. O projeto integra análises de vendas, logística, satisfação dos clientes e sentimentos dos comentários.
+
+A aplicação apresenta indicadores, gráficos, mapas, modelos estatísticos, séries temporais, recomendações consultivas e um assistente de Inteligência Artificial para interação com os dados.
+
+**Tecnologias:** Python, Streamlit, Pandas, NumPy, Plotly, Statsmodels, SciPy e Groq API.
+
+[Acessar aplicação](https://consultoriaestatistica-kbvturlininhiz5yklxxmn.streamlit.app/){.btn .btn-primary target="_blank"}
+
+### Modelagem e Previsão da Taxa de Suicídios (1980–2023)
+
+Análise de série temporal desenvolvida com dados anuais do **IPEADATA**. O projeto compara os métodos de Suavização Exponencial Simples, Holt e ETS para modelar a evolução da taxa e realizar previsões.
+
+Os modelos foram avaliados pelas métricas MAE e RMSE. O modelo **ETS(A,A,N)** apresentou o melhor desempenho preditivo, identificando uma tendência crescente e ausência de sazonalidade.
+
+**Tecnologias:** R, pacote forecast, análise de séries temporais, visualização de dados e Quarto.
+
+---
+
+## Experiência profissional
+
+### Atendente de Telemarketing — AeC
+
+**Período:** maio de 2025 – atual
+
+- Atendimento e suporte aos clientes por telefone e chat;
+- Esclarecimento de dúvidas sobre produtos e serviços;
+- Registro e atualização das informações de atendimento;
+- Identificação e encaminhamento de solicitações;
+- Resolução de problemas conforme os procedimentos da empresa;
+- Cumprimento de metas de qualidade e produtividade.
+
+### Analista de Crédito — Grupo M3 Soluções
+
+  
+**Período:** agosto de 2019 – janeiro de 2025
+
+- Atendimento e orientação sobre produtos financeiros;
+- Simulação e contratação de empréstimos e consórcios;
+- Análise de informações e documentos para operações de crédito;
+- Apresentação de condições, prazos e formas de pagamento;
+- Registro e acompanhamento de propostas;
+- Cumprimento dos procedimentos de segurança e qualidade.

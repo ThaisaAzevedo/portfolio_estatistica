@@ -1,15 +1,35 @@
 ---
-title: "Projetos de Pesquisa"
+title: "Projetos"
+subtitle: "Trabalhos acadêmicos e aplicações desenvolvidas"
+toc: false
 format:
   html:
     css: styles.css
+    code-tools: false
 ---
 
+## Olist Business Intelligence
 
-## Projetos em Andamento
+**Dashboard interativo | Python e Streamlit**
 
-::: {.project-grid}
+Projeto desenvolvido em equipe na disciplina de **Consultoria Estatística** para analisar dados do e-commerce Olist.
 
-:::
+A aplicação reúne indicadores de vendas, análises logísticas, avaliações de clientes, classificação de sentimentos, mapas, séries temporais e recomendações consultivas. Também possui um assistente de Inteligência Artificial para interação com os dados.
 
+**Principais tecnologias:** Python, Streamlit, Pandas, Plotly, Statsmodels e Groq API.
 
+[Acessar aplicação](https://consultoriaestatistica-kbvturlininhiz5yklxxmn.streamlit.app/){.btn .btn-primary target="_blank"}
+
+---
+
+## Modelagem e Previsão da Taxa de Suicídios
+
+**Análise de séries temporais | R**
+
+Projeto de modelagem e previsão da taxa de suicídios no período de **1980 a 2023**, utilizando dados anuais do IPEADATA.
+
+Foram comparados os modelos de Suavização Exponencial Simples, Holt e ETS. A avaliação pelas métricas MAE e RMSE indicou que o modelo **ETS(A,A,N)** apresentou o melhor desempenho preditivo.
+
+**Principais tecnologias:** R, pacote forecast, séries temporais, visualização de dados e Quarto.
+
+[Ver relatório](https://github.com/ThaisaAzevedo/projeto_series_temporal/blame/main/Series%20temporal%20-%20Taxa%20de%20suicidio.html){.btn .btn-primary target="_blank"}
